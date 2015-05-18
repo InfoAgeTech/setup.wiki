@@ -26,8 +26,8 @@ Intro to Terminal
     - ``cat some-file.txt``
     - ``cd some/path``
     - ``cd ..``
-    - chmod g+w some-file.txt
-    - chown ubuntu:ubuntu some-file.txt
+    - ``chmod g+w some-file.txt``
+    - ``chown ubuntu:ubuntu some-file.txt``
 - Read an understand the following pages/videos:
     - http://blog.teamtreehouse.com/introduction-to-the-mac-os-x-command-line
     - https://www.youtube.com/watch?v=yIY3iPDVUBg
