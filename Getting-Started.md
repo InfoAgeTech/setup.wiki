@@ -80,6 +80,8 @@ Intro to Python
 Intro to Virtual Environments
 -----------------------------
 - create a new virtual environment
+    - mkvirtualenv
+    - python3 -m venv
 - activate the venv
 - install an app inside the venv
 - deactivate the venv
