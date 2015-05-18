@@ -1,0 +1,100 @@
+Intro to Moving Media
+---------------------
+- send invite for new account
+    - create a movie
+- edit the movie
+- view the movie
+
+Intro to Mac
+------------
+- Finder
+- Terminal
+- Spotlight Search
+
+Intro to Terminal
+-----------------
+- iTerm
+- open python shell
+- intro on permissions (file and folder)
+- user home directory vs root directory
+- be abl to address the following commands do:    
+    - ``ls``
+    - ``ls -la``
+    - ``mkdir``
+    - ``rm -r "something"``
+    - ``vi some-file.txt``
+    - ``cat some-file.txt``
+    - ``cd some/path``
+    - ``cd ..``
+- Read an understand the following pages/videos:
+    - http://blog.teamtreehouse.com/introduction-to-the-mac-os-x-command-line
+    - https://www.youtube.com/watch?v=yIY3iPDVUBg
+
+Intro to Github
+---------------
+Github is what we user for version control.
+
+Be able to answer the following questions:
+
+- what do the following commands do:
+    - ``git checkout``
+    - ``git fetch``
+    - ``git pull``
+    - ``git push``
+    - ``git branch``
+- what's the difference between "git pull" and "git fetch"
+- what's a branch?
+- what's a fork?
+- what's a pull request?
+- learn the github markdown syntax:
+    - https://help.github.com/articles/markdown-basics/
+- Go through the interactive github tutorial:
+    - https://try.github.io
+
+Intro to Eclipse
+----------------
+Eclipse is the IDE (integrated development environment) use to do our development.
+
+Topics to cover:
+
+- preferences
+- pydev
+- project explorer
+- git repositories
+
+Intro to Waffle
+---------------
+Project management tightly integrated with github workflow.
+
+
+Intro to Trello
+---------------
+Good for task and list of things to do not necessarily code related.
+
+Intro to Python
+---------------
+- open the shell in the terminal and write some simple commands
+
+Intro to Virtual Environments
+-----------------------------
+- create a new virtual environment
+- activate the venv
+- install an app inside the venv
+- deactivate the venv
+
+Intro to Chrome Dev Tools
+-------------------------
+Chrome dev tools will make web development so much easier.
+
+Go through the Chrome devtools course online:
+
+- http://discover-devtools.codeschool.com/
+
+First Task
+----------
+1. Create a virtual environment called ``py34`` that you will work from.
+1. Create a new Github repository in your personal account name ``django-tutorial``.
+1. Check out the ``django-tutorial`` repository to your local machine at ``~/github/django-tutorial`` and go through all parts of the django tutorial located at:
+    - https://docs.djangoproject.com/en/1.8/intro/tutorial01/
+1. Once you have completed all parts of the tutorial, commit your changes to github repo.  
+1. Upon successful completion of this task, you should have a working version of the django app that I can checkout and run on my machine.
