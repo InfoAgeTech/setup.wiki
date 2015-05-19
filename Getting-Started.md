@@ -102,3 +102,15 @@ First Task
     - https://docs.djangoproject.com/en/1.8/intro/tutorial01/
 1. Once you have completed all parts of the tutorial, commit your changes to github repo.  
 1. Upon successful completion of this task, you should have a working version of the django app that I can checkout and run on my machine.
+
+Second Task
+-----------
+1. Create a new branch in the ``django-tutorial`` repo called ``adding-tests``.
+1. Add the following tests for the ``Poll`` model you created in the django tutorial.  This file should be located at in the ``polls`` app at ``polls/tests/test_models.py``:
+    1. ``test_add_poll``
+    1. ``test_edit_poll``
+    1. ``test_delete_poll``
+1. Create a pull request from your ``adding-tests`` branch to your ``master`` branch.
+1. When you have submitted the pull request, let me know and I will review the code.
+1. Once I have reviewed your code and given you the ok, merge your pull request that you created.
+1. Your master branch will now have all the code from your 
