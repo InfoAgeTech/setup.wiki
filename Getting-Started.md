@@ -106,7 +106,7 @@ First Task
 Second Task
 -----------
 1. Create a new branch in the ``django-tutorial`` repo called ``adding-tests``.
-1. Add the following tests for the ``Poll`` model you created in the django tutorial.  This file should be located at in the ``polls`` app at ``polls/tests/test_models.py``:
+1. Add the following tests for the ``Poll`` model you created in the django tutorial.  This file should be located at in the ``polls`` app at ``polls/tests/test_models.py``.  For some test examples, see all the files that are prefixed with ``test_`` in https://github.com/InfoAgeTech/django-core/tree/master/tests:
     1. ``test_add_poll``
     1. ``test_edit_poll``
     1. ``test_delete_poll``
