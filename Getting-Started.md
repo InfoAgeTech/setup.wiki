@@ -110,7 +110,11 @@ Second Task
     1. ``test_add_poll``: test that a poll was successfully created
     1. ``test_edit_poll``: test that editing a poll was successful
     1. ``test_delete_poll``: test that when a poll is deleted, the poll no longer exists in the database
-1. Create a pull request from your ``adding-tests`` branch to your ``master`` branch.
+1. When you have finished writing the tests, create a pull request from your ``adding-tests`` branch to your ``master`` branch.
 1. When you have submitted the pull request, let me know and I will review the code.
 1. Once I have reviewed your code and given you the ok, merge your pull request that you created.
-1. Your master branch will now have all the code from your 
+1. Your master branch will now have all the code from your.
+
+Congratulations!
+----------------
+Congratulations on completing the getting started document!  You are now on your way to becoming a Django web developer!
