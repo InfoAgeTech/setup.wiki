@@ -107,9 +107,9 @@ Second Task
 -----------
 1. Create a new branch in the ``django-tutorial`` repo called ``adding-tests``.
 1. Add the following tests for the ``Poll`` model you created in the django tutorial.  This file should be located at in the ``polls`` app at ``polls/tests/test_models.py``.  (For some test examples, see all the files that are prefixed with ``test_`` in https://github.com/InfoAgeTech/django-core/tree/master/tests):
-    1. ``test_add_poll``: test that a poll was successfully created
-    1. ``test_edit_poll``: test that editing a poll was successful
-    1. ``test_delete_poll``: test that when a poll is deleted, the poll no longer exists in the database
+    1. ``test_add_question``: test that a poll was successfully created
+    1. ``test_edit_question``: test that editing a poll was successful
+    1. ``test_delete_question``: test that when a poll is deleted, the poll no longer exists in the database
 1. When you have finished writing the tests, create a pull request from your ``adding-tests`` branch to your ``master`` branch.
 1. When you have submitted the pull request, let me know and I will review the code.
 1. Once I have reviewed your code and given you the ok, merge your pull request that you created.
